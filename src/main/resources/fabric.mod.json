@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"fastexp","version":"1.0.0+1.20.1-unofficial.1","environment":"client","name":"Fast XP (Unofficial Backport)","authors":["Shikaru","JustHari01 (backport)"],"license":"MIT","entrypoints":{"client":["dev.justhari.fastxp.FastXP"]},"depends":{"java":">=17","fabricloader":">=0.16.14","fabric-api":"*","minecraft":"1.20.1"}}
